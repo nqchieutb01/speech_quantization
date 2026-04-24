@@ -1,0 +1,16 @@
+vllm bench serve \
+        --backend openai-audio \
+        --model Whisper/whisper-large-v3 \
+        --endpoint /v1/audio/transcriptions \
+        --host 0.0.0.0 \
+        --port 8001 \
+        --dataset-name hf \
+        --dataset-path openslr/librispeech_asr \
+        --hf-subset clean \
+        --hf-split test \
+        --num-prompts 640 \
+        --max-concurrency 32 \
+        --no-stream \
+        --no-oversample \
+        --ready-check-timeout-sec 600 \
+        --profile

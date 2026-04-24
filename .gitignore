@@ -1,0 +1,46 @@
+# Python caches and bytecode
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+test/
+speechquantization/
+
+# Jupyter artifacts
+.ipynb_checkpoints/
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+
+# Local environment/config files
+.env
+.env.*
+.python-version
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Project outputs and local artifacts
+output/
+plot.png
+sample.wav
+
+# Large local model directories
+qwen_audio_models/
+whisper_models/
+.hf_datasets_cache/
+
+# Do not upload dataset contents (keep helper scripts tracked)
+data/**
+!data/
+!data/**/*.py
+!data/**/*.md
